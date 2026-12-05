@@ -24,13 +24,13 @@ New here? We'd love to get to know you!
 
 Each session is followed by a **[Session Review](Session%20Reviews)**, where we summarize the discussion, highlight key points, and note further directions for exploration.
 
-Here Is Our Leader Board
+## Here Is Our Leader Board!
 
 |Rank|Name|Total 💡Insight Points💡|
 |---|---|---|
-|1|Erfan Poursoleimani|**140💡**|
-|1|Pouria Moradpour|**140💡**|
-|3|Shayan Najafian|**100💡**|
+|1|Shayan Najafian|**160💡**|
+|2|Erfan Poursoleimani|**140💡**|
+|2|Pouria Moradpour|**140💡**|
 |4|Mahdi Meskin|**80💡**|
 |5|Ali Fazel|**30💡**|
 |5|Behnam Moein|**30💡**|

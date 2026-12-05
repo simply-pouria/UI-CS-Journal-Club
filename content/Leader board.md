@@ -1,9 +1,10 @@
 
+
 |Rank|Name|Total 💡Insight Points💡|
 |---|---|---|
-|1|Erfan Poursoleimani|**140💡**|
-|1|Pouria Moradpour|**140💡**|
-|3|Shayan Najafian|**100💡**|
+|1|Shayan Najafian|**160💡**|
+|2|Erfan Poursoleimani|**140💡**|
+|2|Pouria Moradpour|**140💡**|
 |4|Mahdi Meskin|**80💡**|
 |5|Ali Fazel|**30💡**|
 |5|Behnam Moein|**30💡**|
@@ -39,5 +40,7 @@
 ### 💡 Legend
 
 - **Attendance** – 10💡
+    
 - **Presentation** – 30💡
+    
 - **Session Review** – 20💡
